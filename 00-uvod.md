@@ -104,7 +104,7 @@ Vykonávají ji:
 - určuje **složení senátů** a **přidělování věcí** podle předem stanovených pravidel (rotační kolečko, specializace agendou) — nikoli ad hoc;
 - je **veřejně přístupný** (web soudu); strana má právo namítat obsazení senátu;
 - změny v průběhu roku jsou přípustné jen z **taxativně vymezených důvodů** (přetížení, nemoc, dovolená, odchod);
-- porušení rozvrhu zakládá **zmatečnost** (§ 229 odst. 1 písm. f) OSŘ) a důvod ústavní stížnosti — ÚS opakovaně rušil rozhodnutí pro porušení čl. 38 LZPS (**Pl. ÚS 6/98**, **III. ÚS 711/01**, **I. ÚS 2769/15**).
+- porušení rozvrhu zakládá **zmatečnost** (§ 229 odst. 1 písm. f) OSŘ) a důvod ústavní stížnosti — ÚS opakovaně rušil rozhodnutí pro porušení čl. 38 LZPS (**I. ÚS 2769/15**).
 
 Rozvrh práce je tak v praxi **jeden z nejvýznamnějších nástrojů ochrany nezávislosti** v jednotlivé věci.
 

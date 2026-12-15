@@ -1522,14 +1522,14 @@ Kárné odpovědnosti dle ZoSS podléhají pouze soudci a vyjmenovaní funkcion�
 
 #### Subjektivní stránka — zavinění
 
-V obou skutkových podstatách zákon výslovně vyžaduje **zavinění**. Forma zavinění (úmysl nebo nedbalost) není v zákoně specifikována; **kárný senát NSS** v ustálené rozhodovací praxi (například věc 13 Kss 1/2010, 13 Kss 5/2015) připouští kárné provinění i z nedbalosti (například průtahy v řízení mohou být zaviněny nedbalostí).
+V obou skutkových podstatách zákon výslovně vyžaduje **zavinění**. Forma zavinění (úmysl nebo nedbalost) není v zákoně specifikována; **kárný senát NSS** v ustálené rozhodovací praxi (například věc 13 Kss 1/2010, 13 Kss 3/2015) připouští kárné provinění i z nedbalosti (například průtahy v řízení mohou být zaviněny nedbalostí).
 
 #### Specifická skutková podstata u funkcionářů soudu — odst. 2
 
 Funkcionáři soudu (předsedové, místopředsedové, předsedové kolegií NS/NSS) odpovídají **navíc** za porušení povinností spojených s jejich funkcí — typicky **selhání ve výkonu státní správy soudů** (§§ 118–127), v dohledu nad podřízenými soudci (§ 128) nebo v personálních záležitostech.
 
 > **Mezní případ — soudcovská nezávislost vs. kárná odpovědnost:**
-> Klíčovou otázkou je, do jaké míry může být soudce kárně postižen za **obsah svých rozhodnutí**. Zásada nezávislosti soudce (čl. 82 odst. 1 Ústavy) vylučuje, aby byl soudce kárně postižen za **právní názor** projevený v rozhodnutí. Kárně lze stíhat jen **excesy** vybočující ze standardu výkladu (úmyslné zkreslení skutkového stavu, hrubě nepřezkoumatelné odůvodnění, soustavné porušování procesních norem). Tuto hranici opakovaně vymezil kárný senát NSS i Ústavní soud (např. nález Pl. ÚS 7/02, věc Brož).
+> Klíčovou otázkou je, do jaké míry může být soudce kárně postižen za **obsah svých rozhodnutí**. Zásada nezávislosti soudce (čl. 82 odst. 1 Ústavy) vylučuje, aby byl soudce kárně postižen za **právní názor** projevený v rozhodnutí. Kárně lze stíhat jen **excesy** vybočující ze standardu výkladu (úmyslné zkreslení skutkového stavu, hrubě nepřezkoumatelné odůvodnění, soustavné porušování procesních norem). Tuto hranici opakovaně vymezil kárný senát NSS i Ústavní soud.
 
 #### F. Kazuistika
 
@@ -1541,7 +1541,7 @@ Funkcionáři soudu (předsedové, místopředsedové, předsedové kolegií NS/
 - *Komentované ustanovení:* § 87 odst. 1 ZoSS — kárné provinění jako zaviněné porušení povinností soudce nebo zaviněné chování narušující důstojnost funkce a důvěru v nezávislé, nestranné, odborné a spravedlivé rozhodování.
 - *Související ustanovení téhož zákona:* § 79 (nezávislost soudce, povinnost rozhodovat v přiměřených lhůtách), § 80 (svědomitý výkon funkce, důstojnost), § 88 (kárná opatření), § 88a (výtka), § 89 (zánik kárné odpovědnosti).
 - *Související předpisy:* čl. 82 odst. 1 Ústavy (nezávislost soudce); zák. č. 7/2002 Sb. (kárné řízení).
-- *Judikatura:* ÚS I.ÚS 2420/11 a III.ÚS 1076/07 (citováno) — odlišný právní názor není zásahem do nezávislosti a sám o sobě nezakládá kárné provinění, ale je nutné dodržet zásady spravedlivého procesu; vysoká míra osobní odpovědnosti soudce. Pl. ÚS 7/02 a kárná praxe NSS (13 Kss) — průtahy jsou kárným proviněním i z nedbalosti.
+- *Judikatura:* ÚS I.ÚS 2420/11 a III.ÚS 1076/07 (citováno) — odlišný právní názor není zásahem do nezávislosti a sám o sobě nezakládá kárné provinění, ale je nutné dodržet zásady spravedlivého procesu; vysoká míra osobní odpovědnosti soudce. Kárná praxe NSS (13 Kss) — průtahy jsou kárným proviněním i z nedbalosti.
 
 **4. Subsumpce.** Průtahy s vyhotovením rozsudků jsou zaviněným porušením povinnosti rozhodovat v přiměřených lhůtách (§ 79) — naplňují první alternativu § 87 odst. 1; zavinění postačí ve formě nedbalosti. Naproti tomu odlišný právní názor projevený v rozhodnutí je výkonem nezávislosti (čl. 82 odst. 1 Ústavy); kárně postižitelný není, ledaže by šlo o exces (úmyslné zkreslení skutku, hrubě nepřezkoumatelné odůvodnění, soustavné porušování procesních norem), což zde tvrzeno není.
 
